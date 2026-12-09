@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Custom software and open-source developer tools.</strong><br>
-  Independent software studio · Europe
+  <strong>Independent engineering across software, electronics and connected systems.</strong><br>
+  Sidelobe Labs · Europe
 </p>
 
 <p align="center">
@@ -15,29 +15,47 @@
 
 ---
 
-Sidelobe builds web applications, internal tools and automation for teams. We also publish developer tools that came out of problems we encountered while building and running software.
+Sidelobe Labs is an independent engineering practice. The work spans software, embedded systems, electronics and connected devices.
 
-## Open source
+The public portfolio links to source repositories and records release status and technical limits. Some projects are maintained under this organisation; others are published from the founder's personal GitHub account.
+
+## Selected projects
 
 ### RuntimeTruth
 
-A command-line tool for checking Codex runtime state against a reviewed baseline. It can compare model settings, permissions and instruction-file fingerprints, and optionally verify a baseline signed with Sigstore.
+A local CLI for inspecting Codex runtime settings and comparing selected evidence with a reviewed baseline. A PASS only means the selected evidence matched the selected baseline; it is not a security or compliance certification.
 
-[PyPI](https://pypi.org/project/runtimetruth/) · [Project page](https://sidelobe.dev/open-source/runtimetruth/) · [Source](https://github.com/sidelobe-labs/runtimetruth) · [Releases](https://github.com/sidelobe-labs/runtimetruth/releases)
+[Project page](https://sidelobe.dev/open-source/runtimetruth/) · [Source](https://github.com/sidelobe-labs/runtimetruth) · [PyPI](https://pypi.org/project/runtimetruth/)
 
 ### PowerContract
 
-Map signals from waveform CSV files, define voltage and timing checks in YAML, and run them against new captures. Each requirement reports PASS, FAIL or INDETERMINATE with its measured value and margin.
+Checks waveform CSV captures against voltage and timing requirements defined in YAML. Requirements return PASS, FAIL or INDETERMINATE with measured values and margins.
 
-[Project page](https://sidelobe.dev/open-source/powercontract/) · [PyPI](https://pypi.org/project/powercontract/) · [Source and documentation](https://github.com/sidelobe-labs/powercontract)
+[Project page](https://sidelobe.dev/open-source/powercontract/) · [Source](https://github.com/sidelobe-labs/powercontract) · [PyPI](https://pypi.org/project/powercontract/)
+
+### ESP32 networking libraries
+
+ESP32Eduroam handles enterprise Wi-Fi authentication with certificate checks. ESP32OpenVPN integrates OpenVPN 3 Core with a dedicated lwIP interface for TCP access to a private IPv4 peer. It is not a full VPN router.
+
+[Project page](https://sidelobe.dev/open-source/esp32-networking/) · [ESP32Eduroam](https://github.com/artur-panek/esp32-eduroam) · [ESP32OpenVPN](https://github.com/artur-panek/esp32-openvpn)
+
+### route-explain
+
+Inspects the route selected by the running Linux kernel for a supplied network flow, then explains the relevant rules and tables. It does not change routing configuration.
+
+[Project page](https://sidelobe.dev/open-source/route-explain/) · [Source](https://github.com/artur-panek/route-explain)
+
+### Home Assistant diagnostics
+
+Two experimental projects for configuration reference inspection and event-based incident review. Their documentation describes the limits of static analysis and event correlation.
+
+[Project page](https://sidelobe.dev/open-source/home-assistant-tools/) · [HA Blast Radius](https://github.com/artur-panek/ha-blast-radius) · [HA Forensic Lab](https://github.com/artur-panek/ha-forensic-lab)
 
 ## Working approach
 
-For client work, start with the task people need to complete and agree on the first useful version. Test it with the people who will use it and document how it is deployed and maintained.
+For software and hardware work, agree on the behaviour and constraints before choosing an implementation. Keep the scope proportional to the problem and record what was actually tested.
 
-For public tools, keep the source, limitations, tests and release instructions available in the repository. Neither RuntimeTruth nor PowerContract requires a Sidelobe account or hosted service.
-
-Open-source repositories have their own licenses and support policies. Publishing source code does not imply a hosted service or support agreement.
+For public tools, keep source, examples, release information and known limitations available in the repository. Open-source projects have their own licenses and support policies; publishing source code does not imply a hosted service or support agreement.
 
 ---
 
