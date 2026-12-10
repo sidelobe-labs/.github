@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Custom software and open-source developer tools.</strong><br>
-  Independent software studio · Europe
+  <strong>Independent engineering initiative</strong><br>
+  Software, electronics and connected systems · Europe
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ---
 
-Sidelobe builds web applications, internal tools and automation for teams. We also publish developer tools that came out of problems we encountered while building and running software.
+Sidelobe Labs develops software and hardware projects, from small tools to embedded systems and prototypes. We publish selected work as open source and share technical notes as projects develop.
 
 ## Open source
 
@@ -31,11 +31,15 @@ Map signals from waveform CSV files, define voltage and timing checks in YAML, a
 
 [Project page](https://sidelobe.dev/open-source/powercontract/) · [PyPI](https://pypi.org/project/powercontract/) · [Source and documentation](https://github.com/sidelobe-labs/powercontract)
 
-## Working approach
+### ESP32OpenVPN
 
-For client work, start with the task people need to complete and agree on the first useful version. Test it with the people who will use it and document how it is deployed and maintained.
+An OpenVPN client for the original ESP32 that provides TCP access to a private IPv4 peer. It grew out of a university project and is now maintained by Sidelobe Labs.
 
-For public tools, keep the source, limitations, tests and release instructions available in the repository. Neither RuntimeTruth nor PowerContract requires a Sidelobe account or hosted service.
+[Source and setup guide](https://github.com/sidelobe-labs/esp32-openvpn) · [Releases](https://github.com/sidelobe-labs/esp32-openvpn/releases)
+
+## About the work
+
+Projects often start with a problem encountered in practice or during a personal or academic project. Published repositories document their scope, setup and known limitations. Contributions and technical discussion are welcome.
 
 Open-source repositories have their own licenses and support policies. Publishing source code does not imply a hosted service or support agreement.
 
