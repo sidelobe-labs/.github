@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>Independent engineering across software, electronics and connected systems.</strong><br>
-  Sidelobe Labs · Europe
+  <strong>Independent engineering initiative</strong><br>
+  Software, electronics and connected systems · Europe
 </p>
 
 <p align="center">
@@ -15,47 +15,39 @@
 
 ---
 
-Sidelobe Labs is an independent engineering practice. The work spans software, embedded systems, electronics and connected devices.
+Sidelobe Labs develops software and hardware projects, from small tools to embedded systems and prototypes. We publish selected work as open source and share technical notes as projects develop.
 
-The public portfolio links to source repositories and records release status and technical limits. Some projects are maintained under this organisation; others are published from the founder's personal GitHub account.
-
-## Selected projects
+## Open source
 
 ### RuntimeTruth
 
-A local CLI for inspecting Codex runtime settings and comparing selected evidence with a reviewed baseline. A PASS only means the selected evidence matched the selected baseline; it is not a security or compliance certification.
+A command-line tool for checking Codex runtime state against a reviewed baseline. It can compare model settings, permissions and instruction-file fingerprints, and optionally verify a baseline signed with Sigstore.
 
-[Project page](https://sidelobe.dev/open-source/runtimetruth/) · [Source](https://github.com/sidelobe-labs/runtimetruth) · [PyPI](https://pypi.org/project/runtimetruth/)
+[PyPI](https://pypi.org/project/runtimetruth/) · [Project page](https://sidelobe.dev/open-source/runtimetruth/) · [Source](https://github.com/sidelobe-labs/runtimetruth) · [Releases](https://github.com/sidelobe-labs/runtimetruth/releases)
 
 ### PowerContract
 
-Checks waveform CSV captures against voltage and timing requirements defined in YAML. Requirements return PASS, FAIL or INDETERMINATE with measured values and margins.
+Map signals from waveform CSV files, define voltage and timing checks in YAML, and run them against new captures. Each requirement reports PASS, FAIL or INDETERMINATE with its measured value and margin.
 
-[Project page](https://sidelobe.dev/open-source/powercontract/) · [Source](https://github.com/sidelobe-labs/powercontract) · [PyPI](https://pypi.org/project/powercontract/)
+[Project page](https://sidelobe.dev/open-source/powercontract/) · [PyPI](https://pypi.org/project/powercontract/) · [Source and documentation](https://github.com/sidelobe-labs/powercontract)
 
-### ESP32 networking libraries
+### ESP32OpenVPN
 
-ESP32Eduroam handles enterprise Wi-Fi authentication with certificate checks. ESP32OpenVPN integrates OpenVPN 3 Core with a dedicated lwIP interface for TCP access to a private IPv4 peer. It is not a full VPN router.
+An OpenVPN client for the original ESP32 that provides TCP access to a private IPv4 peer. It grew out of a university project and is now maintained by Sidelobe Labs.
 
-[Project page](https://sidelobe.dev/open-source/esp32-networking/) · [ESP32Eduroam](https://github.com/artur-panek/esp32-eduroam) · [ESP32OpenVPN](https://github.com/artur-panek/esp32-openvpn)
+[Source and setup guide](https://github.com/sidelobe-labs/esp32-openvpn) · [Releases](https://github.com/sidelobe-labs/esp32-openvpn/releases)
 
-### route-explain
+## Related projects
 
-Inspects the route selected by the running Linux kernel for a supplied network flow, then explains the relevant rules and tables. It does not change routing configuration.
+The [ESP32 networking guide](https://sidelobe.dev/open-source/esp32-networking/) covers the VPN client and [ESP32Eduroam](https://github.com/artur-panek/esp32-eduroam), Artur Panek’s separate library for enterprise Wi-Fi.
 
-[Project page](https://sidelobe.dev/open-source/route-explain/) · [Source](https://github.com/artur-panek/route-explain)
+Artur also maintains [route-explain](https://github.com/artur-panek/route-explain) for inspecting Linux routing decisions and two [Home Assistant diagnostic tools](https://sidelobe.dev/open-source/home-assistant-tools/) for exploring configuration references and event history.
 
-### Home Assistant diagnostics
+## About the work
 
-Two experimental projects for configuration reference inspection and event-based incident review. Their documentation describes the limits of static analysis and event correlation.
+Projects often start with a problem encountered in practice or during a personal or academic project. Published repositories document their scope, setup and known limitations. Contributions and technical discussion are welcome.
 
-[Project page](https://sidelobe.dev/open-source/home-assistant-tools/) · [HA Blast Radius](https://github.com/artur-panek/ha-blast-radius) · [HA Forensic Lab](https://github.com/artur-panek/ha-forensic-lab)
-
-## Working approach
-
-For software and hardware work, agree on the behaviour and constraints before choosing an implementation. Keep the scope proportional to the problem and record what was actually tested.
-
-For public tools, keep source, examples, release information and known limitations available in the repository. Open-source projects have their own licenses and support policies; publishing source code does not imply a hosted service or support agreement.
+Each project documents its own license and support policy.
 
 ---
 
