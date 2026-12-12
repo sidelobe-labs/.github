@@ -37,11 +37,17 @@ An OpenVPN client for the original ESP32 that provides TCP access to a private I
 
 [Source and setup guide](https://github.com/sidelobe-labs/esp32-openvpn) · [Releases](https://github.com/sidelobe-labs/esp32-openvpn/releases)
 
+## Related projects
+
+The [ESP32 networking guide](https://sidelobe.dev/open-source/esp32-networking/) covers the VPN client and [ESP32Eduroam](https://github.com/artur-panek/esp32-eduroam), Artur Panek’s separate library for enterprise Wi-Fi.
+
+Artur also maintains [route-explain](https://github.com/artur-panek/route-explain) for inspecting Linux routing decisions and two [Home Assistant diagnostic tools](https://sidelobe.dev/open-source/home-assistant-tools/) for exploring configuration references and event history.
+
 ## About the work
 
 Projects often start with a problem encountered in practice or during a personal or academic project. Published repositories document their scope, setup and known limitations. Contributions and technical discussion are welcome.
 
-Open-source repositories have their own licenses and support policies. Publishing source code does not imply a hosted service or support agreement.
+Each project documents its own license and support policy.
 
 ---
 
